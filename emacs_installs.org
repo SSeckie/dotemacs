@@ -1,0 +1,5 @@
+<2025-01-20 Mon>
+M-x package-install try 
+M-x package-install org-roam [[https://www.orgroam.com/manual.html][Org-roam User Manual]]
+<2025-02-16 Sun>
+package-install which-key
